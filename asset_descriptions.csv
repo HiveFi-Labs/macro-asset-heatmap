@@ -1,0 +1,69 @@
+name,ticker,category,full_name_jp,full_name_en,description
+AUD/USD,AUDUSD=X,Currency,豪ドル/米ドル,Australian Dollar / US Dollar,豪ドル/米ドル為替レート - 1豪ドルが何米ドルかを表す為替レート
+DXY,DX-Y.NYB,Currency,ドル指数,US Dollar Index,US Dollar Index (ドル指数) - 6つの主要通貨に対してドルの強さを測る指数
+EUR/USD,EURUSD=X,Currency,ユーロ/米ドル,Euro / US Dollar,ユーロ/米ドル為替レート - 1ユーロが何米ドルかを表す為替レート
+GBP/USD,GBPUSD=X,Currency,英ポンド/米ドル,British Pound / US Dollar,英ポンド/米ドル為替レート - 1英ポンドが何米ドルかを表す為替レート
+USD/JPY,JPY=X,Currency,米ドル/日本円,US Dollar / Japanese Yen,米ドル/日本円為替レート - 1米ドルが何円かを表す為替レート
+Brent,BZ=F,Commodity,ブレント原油先物,Brent Crude Oil Futures,ブレント原油先物 - 北海産の原油先物価格、国際的な原油価格の基準
+Copper,HG=F,Commodity,銅先物,Copper Futures,銅先物 - 銅の先物価格、経済活動の先行指標として注目される
+DBA,DBA,Commodity,農産物ETF,Invesco DB Agriculture Fund,Invesco DB Agriculture Fund - 農産物ETF、小麦・トウモロコシ・大豆等
+DBC,DBC,Commodity,コモディティ指数ETF,Invesco DB Commodity Index Tracking Fund,Invesco DB Commodity Index Tracking Fund - CRB指数の代替、コモディティETF
+Gold,GC=F,Commodity,金先物,Gold Futures,金先物 - 金の先物価格、安全資産として投資される
+LIT,LIT,Commodity,リチウムETF,Global X Lithium & Battery Tech ETF,Global X Lithium & Battery Tech ETF - リチウム関連株ETF
+Silver,SI=F,Commodity,銀先物,Silver Futures,銀先物 - 銀の先物価格、工業用需要も高い貴金属
+URA,URA,Commodity,ウランETF,Global X Uranium ETF,Global X Uranium ETF - ウラン関連株ETF
+WTI,CL=F,Commodity,WTI原油先物,West Texas Intermediate Crude Oil Futures,WTI原油先物 (West Texas Intermediate) - 米国テキサス州産の原油先物価格
+JP_Auto,1621.T,Japanese Stocks,自動車・輸送機ETF,Japan Automobile & Transportation ETF,自動車・輸送機ETF - トヨタ自動車、ホンダ、日産自動車など自動車メーカーを対象とするETF
+JP_Banks,1615.T,Japanese Stocks,銀行業ETF,Japan Banks ETF,銀行業ETF - 三菱UFJ、三井住友、みずほなど大型銀行を対象とするETF
+JP_Chemicals,1627.T,Japanese Stocks,化学ETF,Japan Chemicals ETF,化学ETF - 花王、信越化学工業、三菱ケミカルなど化学メーカーを対象とするETF
+JP_Construction,1620.T,Japanese Stocks,建設業ETF,Japan Construction ETF,建設業ETF - 鹿島建設、大成建設など建設会社を対象とするETF
+JP_Electrical,1610.T,Japanese Stocks,電気機器ETF,Japan Electrical Equipment ETF,電気機器ETF - ソニー、キーエンス、オムロンなど電気機器メーカーを対象とするETF
+JP_Food,1617.T,Japanese Stocks,食料品ETF,Japan Food Products ETF,食料品ETF - 明治、キッコーマン、味の素など食料品メーカーを対象とするETF
+JP_IT,1616.T,Japanese Stocks,情報・通信業ETF,Japan IT & Communication ETF,情報・通信業ETF - NTT、KDDI、ソフトバンクグループなど情報通信業を対象とするETF
+JP_Machinery,1625.T,Japanese Stocks,機械ETF,Japan Machinery ETF,機械ETF - ファナック、コマツ、日立製作所など機械メーカーを対象とするETF
+JP_Materials,1612.T,Japanese Stocks,素材ETF,Japan Materials ETF,素材ETF - 化学＋鉄鋼など素材関連セクターをまとめたETF
+JP_Mining,1619.T,Japanese Stocks,鉱業ETF,Japan Mining ETF,鉱業ETF - NEXT FUNDS TOPIX-17 鉱業 ETF、資源系企業を対象とするETF
+JP_NonFerrous,1623.T,Japanese Stocks,非鉄金属ETF,Japan Non-Ferrous Metals ETF,非鉄金属ETF - 住友金属鉱山、三菱マテリアルなど非鉄金属メーカーを対象とするETF
+JP_Pharma,1626.T,Japanese Stocks,医薬品ETF,Japan Pharmaceuticals ETF,医薬品ETF - 武田薬品工業、第一三共、アステラス製薬など医薬品メーカーを対象とするETF
+JP_RealEstate,1633.T,Japanese Stocks,不動産業ETF,Japan Real Estate ETF,不動産業ETF - 三井不動産、住友不動産など不動産関連企業を対象とするETF
+JP_Retail,1618.T,Japanese Stocks,小売業ETF,Japan Retail ETF,小売業ETF - ユニクロ（ファーストリテイリング）、セブン&アイなど小売業を対象とするETF
+JP_Securities,1624.T,Japanese Stocks,証券業ETF,Japan Securities ETF,証券業ETF - 野村証券、SMBC日興証券など証券会社を対象とするETF
+JP_Services,1629.T,Japanese Stocks,サービス業ETF,Japan Services ETF,サービス業ETF - リクルートホールディングス、サイバーエージェントなどサービス業を対象とするETF
+JP_Steel,1622.T,Japanese Stocks,鉄鋼ETF,Japan Steel ETF,鉄鋼ETF - 日本製鉄、JFEホールディングスなど鉄鋼メーカーを対象とするETF
+JP_SteelNonFerrous,1628.T,Japanese Stocks,鉄鋼・非鉄ETF,Japan Steel & Non-Ferrous Metals ETF,鉄鋼・非鉄ETF - NEXT FUNDS TOPIX-17 鉄鋼・非鉄 ETF、日本製鉄、JFEホールディングス、住友金属鉱山など鉄鋼・非鉄金属メーカーを対象とするETF
+Mothers,^MOTHERS,Japanese Stocks,マザーズ指数（東証グロース）,Tokyo Stock Exchange Mothers Index,マザーズ指数 - 東証グロース市場（旧マザーズ）の指数、成長株中心
+Nikkei,^N225,Japanese Stocks,日経平均株価,Nikkei 225 Stock Average,日経平均株価 - 東証1部の主要225銘柄の平均株価
+TOPIX,^TOPX,Japanese Stocks,東証株価指数,Tokyo Stock Price Index,TOPIX - 東証株価指数、東証1部全銘柄の時価総額加重平均
+TSE_REIT,1343.T,Japanese Stocks,東証REIT指数ETF,Tokyo Stock Exchange REIT Index ETF,東証REIT指数ETF - 東証REIT指数に連動するETF
+Dow,^DJI,US Stocks,ダウ平均株価,Dow Jones Industrial Average,ダウ平均株価 - 米国30大企業の株価平均、最も歴史ある株価指数
+NASDAQ100,^NDX,US Stocks,NASDAQ100指数,NASDAQ-100 Index,NASDAQ100指数 - ナスダック市場の大型株100銘柄の指数、ハイテク株中心
+Russell2000,^RUT,US Stocks,ラッセル2000指数,Russell 2000 Index,ラッセル2000指数 - 米国小型株2000銘柄の指数
+S&P500,^GSPC,US Stocks,S&P500指数,S&P 500 Index,S&P500指数 - 米国500大企業の株価指数、米国株式市場の代表的な指標
+XLB,XLB,US Stocks,素材セクターETF,Materials Select Sector SPDR Fund,Materials Select Sector SPDR Fund - 素材関連株ETF
+XLC,XLC,US Stocks,通信サービスセクターETF,Communication Services Select Sector SPDR Fund,Communication Services Select Sector SPDR Fund - 通信サービス関連株ETF
+XLE,XLE,US Stocks,エネルギーセクターETF,Energy Select Sector SPDR Fund,Energy Select Sector SPDR Fund - エネルギー関連株ETF
+XLF,XLF,US Stocks,金融セクターETF,Financial Select Sector SPDR Fund,Financial Select Sector SPDR Fund - 金融関連株ETF
+XLI,XLI,US Stocks,工業セクターETF,Industrial Select Sector SPDR Fund,Industrial Select Sector SPDR Fund - 工業関連株ETF
+XLK,XLK,US Stocks,テクノロジーセクターETF,Technology Select Sector SPDR Fund,Technology Select Sector SPDR Fund - IT・テクノロジー関連株ETF
+XLRE,XLRE,US Stocks,不動産セクターETF,Real Estate Select Sector SPDR Fund,Real Estate Select Sector SPDR Fund - 不動産関連株ETF
+XLU,XLU,US Stocks,公益事業セクターETF,Utilities Select Sector SPDR Fund,Utilities Select Sector SPDR Fund - 公益事業関連株ETF
+XLV,XLV,US Stocks,ヘルスケアセクターETF,Health Care Select Sector SPDR Fund,Health Care Select Sector SPDR Fund - ヘルスケア関連株ETF
+XLY,XLY,US Stocks,一般消費財セクターETF,Consumer Discretionary Select Sector SPDR Fund,Consumer Discretionary Select Sector SPDR Fund - 一般消費財関連株ETF
+EMB,EMB,Bonds,新興国債券ETF,iShares J.P. Morgan USD Emerging Markets Bond ETF,iShares J.P. Morgan USD Emerging Markets Bond ETF - 新興国債券ETF
+HYG,HYG,Bonds,ハイイールド債ETF,iShares iBoxx $ High Yield Corporate Bond ETF,iShares iBoxx $ High Yield Corporate Bond ETF - ハイイールド債（ジャンク債）ETF
+JGB10Y,^JP10Y,Bonds,日本10年国債利回り,Japan 10-Year Government Bond Yield,日本10年国債利回り - 日本10年物国債の利回り（一部環境で取得不可の可能性あり）
+LQD,LQD,Bonds,投資適格社債ETF,iShares iBoxx $ Investment Grade Corporate Bond ETF,iShares iBoxx $ Investment Grade Corporate Bond ETF - 投資適格社債ETF
+SHY,SHY,Bonds,米国短期国債ETF,iShares 1-3 Year Treasury Bond ETF,iShares 1-3 Year Treasury Bond ETF - 米国短期国債ETF
+TIP,TIP,Bonds,インフレ連動債ETF,iShares TIPS Bond ETF,iShares TIPS Bond ETF - インフレ連動債ETF（TIPS: Treasury Inflation-Protected Securities）
+TLT,TLT,Bonds,米国長期国債ETF,iShares 20+ Year Treasury Bond ETF,iShares 20+ Year Treasury Bond ETF - 米国長期国債ETF
+US02Y,^IRX,Bonds,米国2年国債利回り,US 2-Year Treasury Yield,米国2年国債利回り - 米国2年物国債の利回り、短期金利の代表指標
+US10Y,^TNX,Bonds,米国10年国債利回り,US 10-Year Treasury Yield,米国10年国債利回り - 米国10年物国債の利回り、長期金利の代表指標
+VNQ,VNQ,Real Estate,米国リートETF,Vanguard Real Estate ETF,Vanguard Real Estate ETF - 米国リート（不動産投資信託）ETF
+ASHR,ASHR,Emerging Markets,中国CSI300ETF,Xtrackers Harvest CSI 300 China A-Shares ETF,Xtrackers Harvest CSI 300 China A-Shares ETF - 中国CSI300指数連動ETF
+EEM,EEM,Emerging Markets,MSCI新興国ETF,iShares MSCI Emerging Markets ETF,iShares MSCI Emerging Markets ETF - MSCI新興国指数連動ETF
+EWT,EWT,Emerging Markets,台湾株ETF,iShares MSCI Taiwan ETF,iShares MSCI Taiwan ETF - 台湾株ETF
+EWY,EWY,Emerging Markets,韓国株ETF,iShares MSCI South Korea ETF,iShares MSCI South Korea ETF - 韓国株ETF
+EWZ,EWZ,Emerging Markets,ブラジル株ETF,iShares MSCI Brazil ETF,iShares MSCI Brazil ETF - ブラジル株ETF
+INDY,INDY,Emerging Markets,インドNIFTY50ETF,iShares India 50 ETF,iShares India 50 ETF - インドNIFTY50指数連動ETF
+BTC,BTC-USD,Crypto,ビットコイン,Bitcoin,Bitcoin (ビットコイン) - 世界最大の暗号通貨、時価総額1位
+ETH,ETH-USD,Crypto,イーサリアム,Ethereum,Ethereum (イーサリアム) - 世界2位の暗号通貨、スマートコントラクトプラットフォーム
